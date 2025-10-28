@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\bin\Debug\EjercicioVocales.exe.config
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\bin\Debug\EjercicioVocales.exe
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\bin\Debug\EjercicioVocales.pdb
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\obj\Debug\EjercicioVocales.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\obj\Debug\EjercicioVocales.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\obj\Debug\EjercicioVocales.exe
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\obj\Debug\EjercicioVocales.pdb
+C:\Users\UPN\Desktop\xdd\EjercicioVocales\obj\Debug\EjercicioVocales.exe.config

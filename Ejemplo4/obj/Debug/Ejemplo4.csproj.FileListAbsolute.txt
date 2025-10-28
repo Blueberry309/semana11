@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\xdd\Ejemplo4\bin\Debug\Ejemplo4.exe.config
+C:\Users\UPN\Desktop\xdd\Ejemplo4\bin\Debug\Ejemplo4.exe
+C:\Users\UPN\Desktop\xdd\Ejemplo4\bin\Debug\Ejemplo4.pdb
+C:\Users\UPN\Desktop\xdd\Ejemplo4\obj\Debug\Ejemplo4.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\xdd\Ejemplo4\obj\Debug\Ejemplo4.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\xdd\Ejemplo4\obj\Debug\Ejemplo4.exe
+C:\Users\UPN\Desktop\xdd\Ejemplo4\obj\Debug\Ejemplo4.pdb
+C:\Users\UPN\Desktop\xdd\Ejemplo4\obj\Debug\Ejemplo4.exe.config

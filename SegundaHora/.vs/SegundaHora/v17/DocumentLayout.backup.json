@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\xdd\\SegundaHora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEAF2CB4-2A72-47C3-AB1E-1498428A029F}|..\\Ejercicio7creo\\Ejercicio7creo.csproj|c:\\users\\upn\\desktop\\xdd\\ejercicio7creo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5274C105-BD3E-4B34-BEFC-0CE404BE4C30}|..\\Ejercicio6\\Ejercicio6.csproj|c:\\users\\upn\\desktop\\xdd\\ejercicio6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36F20C2E-B673-48F5-8EAA-497FF84FB487}|..\\Ejercicio5\\Ejercicio5.csproj|c:\\users\\upn\\desktop\\xdd\\ejercicio5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{359EB150-A4DF-4B61-AFA8-BE4EA16D8215}|..\\Ejemplo4\\Ejemplo4.csproj|c:\\users\\upn\\desktop\\xdd\\ejemplo4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD84F4A-9470-4148-9F98-2AEE40EFB315}|..\\ejercicio3\\ejercicio3.csproj|c:\\users\\upn\\desktop\\xdd\\ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F6D2D-BF05-4810-A7CD-BBF736DB7BC6}|..\\Ejercicio2\\Ejercicio2.csproj|c:\\users\\upn\\desktop\\xdd\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{070A7E62-EA91-45BE-B9D7-353ED64C062F}|SegundaHora.csproj|c:\\users\\upn\\desktop\\xdd\\segundahora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{070A7E62-EA91-45BE-B9D7-353ED64C062F}|SegundaHora.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio7creo\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejercicio7creo\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio7creo\\Program.cs",
+              "RelativeToolTip": "..\\Ejercicio7creo\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:52:06.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio6\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejercicio6\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio6\\Program.cs",
+              "RelativeToolTip": "..\\Ejercicio6\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:32:21.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejercicio5\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio5\\Program.cs",
+              "RelativeToolTip": "..\\Ejercicio5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:23:29.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\xdd\\Ejemplo4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejemplo4\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\xdd\\Ejemplo4\\Program.cs",
+              "RelativeToolTip": "..\\Ejemplo4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:15:51.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\xdd\\ejercicio3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejercicio3\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\xdd\\ejercicio3\\Program.cs",
+              "RelativeToolTip": "..\\ejercicio3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:07:43.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejercicio2\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\xdd\\Ejercicio2\\Program.cs",
+              "RelativeToolTip": "..\\Ejercicio2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:55:50.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\xdd\\SegundaHora\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\xdd\\SegundaHora\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:35:35.725Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

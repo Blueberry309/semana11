@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\bin\Debug\FUNAL_SEMANA11.exe.config
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\bin\Debug\FUNAL_SEMANA11.exe
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\bin\Debug\FUNAL_SEMANA11.pdb
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\obj\Debug\FUNAL_SEMANA11.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\obj\Debug\FUNAL_SEMANA11.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\obj\Debug\FUNAL_SEMANA11.exe
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\obj\Debug\FUNAL_SEMANA11.pdb
+C:\Users\UPN\Desktop\xdd\FUNAL_SEMANA11\obj\Debug\FUNAL_SEMANA11.exe.config

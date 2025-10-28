@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\xdd\SegundaHora\bin\Debug\SegundaHora.exe.config
+C:\Users\UPN\Desktop\xdd\SegundaHora\bin\Debug\SegundaHora.exe
+C:\Users\UPN\Desktop\xdd\SegundaHora\bin\Debug\SegundaHora.pdb
+C:\Users\UPN\Desktop\xdd\SegundaHora\obj\Debug\SegundaHora.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\xdd\SegundaHora\obj\Debug\SegundaHora.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\xdd\SegundaHora\obj\Debug\SegundaHora.exe
+C:\Users\UPN\Desktop\xdd\SegundaHora\obj\Debug\SegundaHora.pdb
